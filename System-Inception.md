@@ -3,11 +3,11 @@ The System Inception Model provides a high-level view of the Delivery App System
 
 **The Delivery App System Inception**
 
-* [System Requirements](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/System-Inception#system-requirements)
-   * [Product Users](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/System-Inception#product-users)
-   * [Backlog](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/System-Inception#backlog)
-   * [Use Case Diagram](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/System-Inception#use-case-diagram)
-* [Technology Plan](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/System-Inception#technology-plan)
+* [System Requirements](https://github.com/bryanlikescode/Delivery/wiki/System-Inception#system-requirements)
+   * [Product Users](https://github.com/bryanlikescode/Delivery/wiki/System-Inception#product-users)
+   * [Backlog](https://github.com/bryanlikescode/Delivery/wiki/System-Inception#backlog)
+   * [Use Case Diagram](https://github.com/bryanlikescode/Delivery/wiki/System-Inception#use-case-diagram)
+* [Technology Plan](https://github.com/bryanlikescode/Delivery/wiki/System-Inception#technology-plan)
 
 # System Requirements
 
