@@ -2,15 +2,15 @@
 Sprint 1 of the Delivery app project encompasses implementing a login for a shopper and profile viewing for a driver. The functionality chosen will, while providing a minimally viable product (MVP), allow us to explore application development using React Native; in particular, to explore using Google maps with React Native. This page presents the Elaboration Model for the sprint. This page presents the Inception Model for the sprint.
 
 ***
-* [Sprint 1 Inception Model](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#sprint-1-inception-model)
-  * [Requirements](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#requirements)
-    * [Backlog](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#backlog)
-    * [Use Case Model](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#use-case-model)
-    * [Actor Details](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#actor-details)
-    * [Abuse Cases](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#abuse-cases)
-  * [Technology Plan](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#technology-plan)
-  * [Risk Analysis](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#risk-analysis)
-  * [Architecture for Sprint 1](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/Sprint-1-Inception#architecture-for-sprint-1)
+* [Sprint 1 Inception Model](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#sprint-1-inception-model)
+  * [Requirements](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#requirements)
+    * [Backlog](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#backlog)
+    * [Use Case Model](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#use-case-model)
+    * [Actor Details](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#actor-details)
+    * [Abuse Cases](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#abuse-cases)
+  * [Technology Plan](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#technology-plan)
+  * [Risk Analysis](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#risk-analysis)
+  * [Architecture for Sprint 1](https://github.com/bryanlikescode/Delivery/wiki/Sprint-1-Inception#architecture-for-sprint-1)
 
 ***
 ## Requirements
