@@ -21,7 +21,7 @@ Sprint 1 of the Delivery app project encompasses implementing a login for a shop
 |View My Profile| As a driver, I want to view my profile so I can see a history of my deliveries.|
 
 ### Use Case Model
-![Use Case Model](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/blob/main/Images/Use%20Case%20Model.png)
+![Use Case Model](https://github.com/bryanlikescode/Delivery/blob/main/Images/Use%20Case%20Model.png)
 ### Actor Details
 | Actor | Description |
 | :-- | :-- |
@@ -69,4 +69,4 @@ The technology plan for the sprint indicates the technologies that will be emplo
 | Time for the developer to work on the project is limited due to the demands of their class schedule. | Schedule meetings over weekends to assure everyone is available and work is being completed. | 
 | Inadequate testing does not cover requirements. | Review a variety of automated testing tools and choose one. | 
 ## Architecture for Sprint 1
-![ Architecture ](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/blob/main/Images/UML%20Architecture%20Diagram%20User%20Stories.png)
+![ Architecture ](https://github.com/bryanlikescode/Delivery/blob/main/Images/UML%20Architecture%20Diagram%20User%20Stories.png)
