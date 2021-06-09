@@ -23,7 +23,7 @@ The System Inception Model provides a high-level view of the Delivery App System
 [User Stories - Trello](https://trello.com/b/W51ucftZ/the-delivery-app)
 
 ## Use Case Diagram
-![Use Case Diagram](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/blob/main/Images/Updated%20-%20Delivery%20App%20Diagram.png)
+![Use Case Diagram](https://github.com/bryanlikescode/Delivery/blob/main/Images/Updated%20-%20Delivery%20App%20Diagram.png)
 
 # Technology Plan
 ### Phone App Technologies 
@@ -75,7 +75,7 @@ The System Inception Model provides a high-level view of the Delivery App System
 
 
 ## Risk Analysis
-Click [here](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/wiki/System-Inception-Risk-Analysis-Worksheet) to view the full analysis worksheet.
+Click [here](https://github.com/bryanlikescode/Delivery/wiki/System-Inception-Risk-Analysis-Worksheet) to view the full analysis worksheet.
 ### Business Goals
 |ID | Business Goal | Description|
 |---|--------|----------------|
@@ -144,4 +144,4 @@ Assumptions
   * 5.2  months - (160 hours/person month x 5.2 person month)/ 160 hours/month
 
 ## Initial Architecture
-![Initial Architecture Diagram](https://github.com/MCS-Drury/SE-Spr2021-Team-Da-Baby/blob/main/Images/UML%20Architecture%20Diagram.png)
+![Initial Architecture Diagram](https://github.com/bryanlikescode/Delivery/blob/main/Images/UML%20Architecture%20Diagram.png)
